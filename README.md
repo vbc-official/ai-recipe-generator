@@ -46,6 +46,29 @@ Copy `skills/ai-recipe-generator/` into `~/.gemini/config/skills/`, `~/.claude/s
 
 ---
 
+## Core Capabilities & Functional Overview / Chức năng Cốt lõi
+
+1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-recipe-generator/SKILL.md` and bilingual templates in `skills/ai-recipe-generator/references/templates.md`.
+2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
+3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
+
+### Sample Prompts / Câu lệnh mẫu
+- *"Cook a meal using only or mostly ingredients already in their fridge/pantry ("What can I make with...")"*
+- *"Adapt a dish for dietary needs or allergies (keto, vegan, gluten-free, dairy-free, high-protein, low-sodium)"*
+- *"Get estimated calories and protein/carb/fat macros per serving alongside a recipe"*
+
+## Multi-Language CLI Runners (`scripts/`)
+
+| Language | File | Sample Commands |
+| :--- | :--- | :--- |
+| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
+| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
+| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
+| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
+| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
+
+---
+
 ## License / Giấy phép
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
