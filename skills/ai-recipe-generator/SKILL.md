@@ -1,7 +1,7 @@
 ---
 name: ai-recipe-generator
 description: >-
-  Use when applying AI Recipe Generator: Create balanced recipes from available ingredients with macros, substitutions, and prep timelines. Sáng tạo công thức nấu ăn từ nguyên liệu sẵn có kèm định lượng dinh dưỡng và mẹo chế biến.
+  Use when you need to create balanced recipes from available ingredients with macros, substitutions, and prep timelines | Kích hoạt khi cần sáng tạo công thức nấu ăn từ nguyên liệu sẵn có kèm định lượng dinh dưỡng và mẹo chế biến.
 ---
 
 # AI Recipe Generator
