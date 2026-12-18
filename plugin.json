@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-recipe-generator",
-  "homepage": "https://github.com/vbc-official/ai-recipe-generator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Create balanced recipes from available ingredients with macros, substitutions, and prep timelines. Sáng tạo công thức nấu ăn từ nguyên liệu sẵn có kèm định lượng dinh dưỡng và mẹo chế biến. Target: Home Cooks, Busy Professionals / Người nấu ăn tại nhà.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

@@ -1,13 +1,7 @@
 ---
 name: ai-recipe-generator
-description: "Create balanced recipes from available ingredients with macros, substitutions, and prep timelines. Sáng tạo công thức nấu ăn từ nguyên liệu sẵn có kèm định lượng dinh dưỡng và mẹo chế biến."
-metadata:
-  title: "AI Recipe Generator"
-  group: "Global Bilingual"
-  target_users: "Home Cooks, Busy Professionals / Người nấu ăn tại nhà"
-  menu_categories:
-    - "Lifestyle"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Recipe Generator: Create balanced recipes from available ingredients with macros, substitutions, and prep timelines. Sáng tạo công thức nấu ăn từ nguyên liệu sẵn có kèm định lượng dinh dưỡng và mẹo chế biến.
 ---
 
 # AI Recipe Generator
